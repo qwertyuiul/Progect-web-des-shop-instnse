@@ -1,0 +1,51 @@
+<section>
+  <h1 class="h4 fw-bold mb-3">Checkout</h1>
+
+  <div id="checkout-done" class="grey-box d-none" role="status">
+    <h2 class="h5 fw-bold">Order Placed</h2>
+    <p class="mb-3">Your campus order is ready for collection. Pay at the counter when picking up.</p>
+    <a href="/shop" class="btn-main">Back to Products</a>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-12 col-lg-7">
+      <form id="checkout-form" class="grey-box">
+        <div class="mb-3">
+          <label for="checkout-name" class="form-label">Full Name</label>
+          <input id="checkout-name" type="text" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="checkout-email" class="form-label">Student Email</label>
+          <input id="checkout-email" type="email" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="checkout-pickup" class="form-label">Pickup or Campus Delivery Point</label>
+          <select id="checkout-pickup" class="form-select">
+            <option value="canteen">Main Canteen Counter</option>
+            <option value="library">Library Entrance Desk</option>
+            <option value="arena">Knocknarea Arena Reception</option>
+          </select>
+        </div>
+
+        <div class="mb-3">
+          <label for="checkout-address" class="form-label">Room or Delivery Address (Optional)</label>
+          <input id="checkout-address" type="text" class="form-control">
+        </div>
+
+        <p class="price-text mb-3">Note: No real payment card details are needed for this prototype.</p>
+
+        <button type="submit" class="btn-main">Place Order</button>
+      </form>
+    </div>
+
+    <div class="col-12 col-lg-5">
+      <div class="grey-box">
+        <h2 class="h6 fw-bold mb-3">Order Summary</h2>
+        <ul id="checkout-list" class="list-group mb-3"></ul>
+        <p class="fw-bold text-end mb-0">Total: &euro;<span id="checkout-total">0.00</span></p>
+      </div>
+    </div>
+  </div>
+</section>

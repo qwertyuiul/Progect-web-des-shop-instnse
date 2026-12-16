@@ -1,0 +1,56 @@
+[
+  {
+    "id": "fresh-brewed-coffee",
+    "name": "Fresh Brewed Coffee",
+    "price": 2.50,
+    "image": "coffee-cup",
+    "alt": "Hot cup of fresh brewed coffee",
+    "category": "Hot Drinks",
+    "description": "Freshlyfilter coffee made every morning for students."
+  },
+  {
+    "id": "butter-croissant",
+    "name": "Butter Croissant",
+    "price": 3.00,
+    "image": "croissant",
+    "alt": "Baked golden butter croissant",
+    "category": "Bakery",
+    "description": "Warm butter croissant baked fresh on campus."
+  },
+  {
+    "id": "house-coffee-beans",
+    "name": "House Coffee Beans",
+    "price": 8.50,
+    "image": "coffee-beans",
+    "alt": "Roasted house coffee beans",
+    "category": "Beans",
+    "description": "A bag of medium-roast Arabica coffee beans for home brewing."
+  },
+  {
+    "id": "chocolate-muffin",
+    "name": "Chocolate Muffin",
+    "price": 3.50,
+    "image": "muffin",
+    "alt": "Dark chocolate chip muffin",
+    "category": "Bakery",
+    "description": "Soft chocolate sponge muffin with dark chocolate chips."
+  },
+  {
+    "id": "iced-coffee",
+    "name": "Iced Coffee",
+    "price": 3.75,
+    "image": "iced-coffee",
+    "alt": "Cold iced coffee in a glass",
+    "category": "Cold Drinks",
+    "description": "Chilled double espresso served over ice with cold milk."
+  },
+  {
+    "id": "cheese-sandwich",
+    "name": "Cheese Sandwich",
+    "price": 4.50,
+    "image": "sandwich",
+    "alt": "Cheddar cheese and lettuce sandwich",
+    "category": "Snacks",
+    "description": "Irish cheddar cheese, lettuce, and tomato on wholegrain bread."
+  }
+]

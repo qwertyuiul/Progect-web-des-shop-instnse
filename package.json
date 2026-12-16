@@ -1,0 +1,14 @@
+{
+  "name": "atu-bucetshop",
+  "version": "1.0.0",
+  "description": "ATU bucetShop student coffee shop website",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "minify": "node minify.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-handlebars": "^9.0.1"
+  }
+}

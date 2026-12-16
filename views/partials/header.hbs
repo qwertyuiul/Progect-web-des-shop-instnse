@@ -1,0 +1,15 @@
+<header class="site-header">
+  <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+    <a href="/" class="brand-name">ATU bucetShop</a>
+    <nav aria-label="Main menu">
+      <ul class="list-unstyled d-flex flex-wrap gap-3 mb-0">
+        <li><a href="/" class="nav-link-custom {{#if state.home}}active{{/if}}">Home</a></li>
+        <li><a href="/shop" class="nav-link-custom {{#if state.shop}}active{{/if}}">Products</a></li>
+        <li><a href="/about" class="nav-link-custom {{#if state.about}}active{{/if}}">About</a></li>
+        <li><a href="/cart" class="nav-link-custom {{#if state.cart}}active{{/if}}">Cart <span id="cart-count"></span></a></li>
+        <li><a href="/contact" class="nav-link-custom {{#if state.contact}}active{{/if}}">Contact</a></li>
+        <li id="auth-nav"><a href="/login" class="nav-link-custom {{#if state.login}}active{{/if}}">Login</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>

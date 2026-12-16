@@ -1,0 +1,39 @@
+<section class="hero-banner mb-5">
+  <h1 class="h3 fw-bold">Coffee for Every Student</h1>
+  <p class="price-text mb-3">Fresh coffee and simple snacks at studentfriendly prices.</p>
+  <a href="/shop" class="btn-main">Browse Products</a>
+</section>
+
+<section>
+  <h2 class="h4 fw-bold mb-3">Featured Products</h2>
+  <div class="row g-4">
+    {{#each featured}}
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="product-card">
+          <a href="/product/{{this.id}}" class="mb-3 d-block">
+            <picture>
+              <source
+                srcset="/images/{{this.image}}-400.webp 400w, /images/{{this.image}}-800.webp 800w"
+                sizes="(max-width: 576px) 90vw, (max-width: 992px) 45vw, 350px"
+                type="image/webp">
+              <img
+                src="/images/{{this.image}}-400.jpg"
+                srcset="/images/{{this.image}}-400.jpg 400w, /images/{{this.image}}-800.jpg 800w"
+                sizes="(max-width: 576px) 90vw, (max-width: 992px) 45vw, 350px"
+                alt="{{this.alt}}"
+                class="product-img"
+                loading="lazy">
+            </picture>
+          </a>
+          <h3 class="h6 mb-1">
+            <a href="/product/{{this.id}}" class="product-link">{{this.name}}</a>
+          </h3>
+          <p class="price-text mb-3">&euro;{{formatPrice this.price}}</p>
+          <div class="mt-auto">
+            <a href="/product/{{this.id}}" class="btn-secondary-box">View Item</a>
+          </div>
+        </article>
+      </div>
+    {{/each}}
+  </div>
+</section>
